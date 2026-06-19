@@ -1,0 +1,155 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: 'MyFontSaveDate';
+    src: url('../font/NVN-MOTHERLAND-SIGNATURE.eot') format('embedded-opentype'),
+         url('../font/NVN-MOTHERLAND-SIGNATURE.woff') format('woff'),
+         url('../font/NVN-Motherland-Signature.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'MyFontSaveDate';
+    src: url('../font/font1/NVN-Motherland-Signature.eot') format('embedded-opentype'),
+         url('../font/font1/NVN-Motherland-Signature.woff') format('woff'),
+         url('../font/font1/NVN-Motherland-Signature.ttf') format('truetype');
+}
+
+#backgroud{
+	height: 500px;
+	background-color: #FFFFFF;
+	
+}
+.text-center{
+	margin-top:-0px;
+	font-family: 'MyFontSaveDate', sans-serif;
+	font-size: 30px;
+	
+}
+.justify-content-start{
+	margin-top: 60px;
+	
+}
+/* Đảm bảo khung chứa bao hết màn hình */
+#backgroud {
+    position: relative; /* Làm gốc tọa độ cho ảnh cánh hoa */
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: #ffffff; /* Hoặc màu nền của bạn */
+}
+
+/* Định vị ảnh cánh hoa phủ lên toàn bộ bề mặt */
+.overlay-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Giúp ảnh tự co giãn đầy màn hình không bị méo */
+    
+    /* QUYẾT ĐỊNH THỨ TỰ LỚP (Z-INDEX): */
+    z-index: 1; /* Nếu muốn cánh hoa nằm DƯỚI chữ, chỉnh z-index thấp */
+    
+    pointer-events: none; /* Giúp khách vẫn click xuyên qua cánh hoa để mở phong bì được */
+}
+
+/* Đẩy chữ nổi lên trên nền */
+.container {
+    position: relative;
+    z-index: 2; /* Lớn hơn z-index của ảnh để chữ luôn nằm TRÊN */
+}
+.envelope-container {
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center;     /* Căn giữa theo chiều dọc nếu có chiều cao cố định */
+    width: 100%;
+    margin-top: 20px;        /* Khoảng cách với phần tên phía trên */
+    margin-bottom: 20px;     /* Khoảng cách với chữ Trân trọng kính mời phía dưới */
+}
+
+.envelope-img {
+    width: 190px;            /* Giữ nguyên kích thước như ảnh mẫu của bạn */
+    height: auto;
+    display: block;
+}
+/* Khung chứa cụm chữ phía dưới phong bì */
+.invite-container {
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Định dạng dòng chữ "Trân trọng kính mời" */
+.invite-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1rem;
+    color: #800020; /* Màu đỏ trầu */
+    letter-spacing: 2px; /* Khoảng cách thưa giữa các chữ cái */
+    margin-bottom: 5px;
+    margin-top: -10px;
+}
+
+/* Định dạng dòng chữ "Nhấp vào màn hình để mở thiệp" */
+.click-instruction-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.6rem;
+    color: #800020;
+    font-weight: normal;
+    margin-bottom: 0px;
+    margin-top: 0;
+}
+
+/* Định dạng cho ảnh chiếc nơ trang trí */
+.ribbon-icon {
+    max-width: 80px;
+    height: auto;
+    opacity: 0.9;
+    transition: transform 0.3s ease;
+}
+
+/* Hiệu ứng phóng nhẹ chiếc nơ khi di chuột vào (nếu xem trên máy tính) */
+.ribbon-icon:hover {
+    transform: scale(1.05);
+}/* Định dạng khối liên kết bọc quanh phong bì */
+.envelope-click-wrapper {
+    display: block;
+    text-decoration: none;
+    width: fit-content; /* Ôm sát vừa vặn kích thước ảnh phong bì */
+    margin: 0 auto;     /* Giữ phong bì luôn nằm chính giữa khối chứa */
+    -webkit-tap-highlight-color: transparent; /* Xóa viền xanh khi chạm trên điện thoại */
+}
+
+/* Định dạng hình ảnh phong bì mới */
+.envelope-img {
+    cursor: pointer;
+    display: block;
+    max-width: 100%;
+    height: auto;
+    touch-action: manipulation; /* Tối ưu độ nhạy khi chạm trên mobile */
+    transition: transform 0.2s ease; 
+}
+
+/* Hiệu ứng nổi bật nhẹ khi di chuột vào phong bì (trên PC) */
+.envelope-img:hover {
+    transform: scale(1.02); 
+}
+/* Trạng thái ban đầu của các phần tử: Ẩn đi và hơi đẩy xuống dưới một chút */
+.fade-in-element {
+    opacity: 0;
+    transform: translateY(15px); /* Tạo hiệu ứng nhấc nhẹ từ dưới lên khi hiện */
+    animation: fadeInUp 1s ease forwards; /* Chạy animation tên là fadeInUp trong 1 giây */
+}
+
+/* Định nghĩa chuyển động fadeInUp */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0); /* Trả về vị trí chuẩn ban đầu */
+    }
+}
+
+/* Các mốc thời gian delay (chờ) để các phần tử hiện ra tuần tự */
+.delay-0 { animation-delay: 0s; }
+.delay-1 { animation-delay: 0.5s; }
+.delay-2 { animation-delay: 0.8s; }
+.delay-3 { animation-delay: 1.2s; }
+.delay-4 { animation-delay: 1.6s; }
