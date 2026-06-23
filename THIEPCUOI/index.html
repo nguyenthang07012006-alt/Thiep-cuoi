@@ -2,54 +2,62 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+	  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Untitled Document</title>
-    <!-- CSS -->
+    <!-- Bootstrap -->
 	<link href="css/bootstrap-5.3.8.css" rel="stylesheet">
-	  <link href="css/comom.css" rel="stylesheet">
-	<!-- JavaScript --> 
+	  <link href="css/thaodo.css" rel="stylesheet">
+	  
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
 	<script src="js/popper-2.11.8.min.js"></script> 
 	<script src="js/bootstrap-5.3.8.js"></script>
-	
-  </head>
+	  </head>
   <body>
-	  <div class="container-fluid" id="backgroud">
-		  <img src="imag/Rectangle 22 copy.png" class="hoa overlay-background fade-in-element delay-0" alt="Cánh hoa">
-		  		  <div class="container">
-			  <div class="row justify-content-start">
-				  		  <div class="col-9 text-center">
-							  <h1 class="fade-in-element delay-1">Thành Đô</h1>
-			   			</div>
-			  	</div>
-			  <div class="row justify-content-end">
-				  <div class="col-8 text-center">
-					  <h1 class="fade-in-element delay-2">Phương Thảo</h1>
-				  </div>
-				  <div class="envelope-container fade-in-element delay-3">
-					  <a href=""></a>
-   			<a href="thiep-chi-tiet.html" class="envelope-click-wrapper">
-        <img src="imag/328eb812a55022dc318016bdc95f75c7.png" class="envelope-img" alt="Phong bì">
-    </a>
-				</div>
-			  </div>
-					  <div class="row justify-content-center invite-container fade-in-element delay-4">
-    					<div class="col-12 text-center">
+	  <audio id="bgMusic" autoplay loop muted>
+    <source src="audio/audiomotdoi.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.onload = function() {
+    const music = document.getElementById("bgMusic");
+    music.muted = false;
+    music.play().catch(() => {});
+}
+</script>
+	  
+	  
+	  <div id="wedding-card-wrapper" class="container-fluid d-flex justify-content-center align-items-center">
         
-								<p class="invite-text">
-           							 Trân trọng kính mời
-       						 </p>
-      			  
-        			<h2 class="click-instruction-text">
-      			      Nhấp vào màn hình để mở thiệp
-       				 </h2>
-        
-       			 <img src="imag/pngtree-white-bow-on.png" class="img-fluid d-block mx-auto ribbon-icon" alt="Nơ trang trí">
+        <div class="card-container text-center position-relative">
+            <img src="img/nhan.png" class="wax-seal" alt="Wax Seal">
+            
+            <div class="paper-content">
+                <h1 class="couple-name">Thành Đô</h1>
+                <h1 class="couple-name">Phương Thảo</h1>
+                <p class="invitation-text">Trân trọng kính mời</p>
+                <img src="img/pngtree-white-bow-on.png" class="ribbon-bow" alt="Ribbon">
+            </div>
+
+            <div class="action-hint">
+                <p>Nhấp vào màn hình để mở thiệp</p>
+            </div>
+        </div>
+
     </div>
-</div>
-		  </div>
-	  </div>
 
-
+    <script src="js/popper-2.11.8.min.js"></script>
+    <script src="js/bootstrap-5.3.8.js"></script>
+	  <script>
+    // 1. Tìm vùng màn hình thiệp (wrapper)
+    const cardWrapper = document.getElementById('wedding-card-wrapper');
+    
+    // 2. Lắng nghe sự kiện khi người dùng nhấp chuột/chạm tay vào màn hình
+    cardWrapper.addEventListener('click', function() {
+        // 3. Chuyển hướng sang link thiệp mời khác (thay link của bạn vào đây)
+        window.location.href = "HAPPY WEDDING.html";
+    });
+</script>
   </body>
 </html>

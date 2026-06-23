@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HAPPY WEDDING</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+	<link href="css/happywedding.css" rel="stylesheet">
+
+ </head>
+ <body>
+<!--------------------------------NHẠC NỀN------------------------------------------>
+<audio id="bgMusic" loop preload="auto">
+    <source src="img/motdoi.mp4" type="audio/mp4">
+</audio>
+<!--------------------------------NHẠC NỀN------------------------------------------>
+<!-------------------------------script -NHẠC NỀN------------------------------------------>'
+				<script>
+				window.addEventListener("load", () => {
+					const music = document.getElementById("bgMusic");
+
+					music.play().catch(error => {
+						console.log("Autoplay bị trình duyệt chặn:", error);
+					});
+				});
+				</script>
+<!-------------------------------script -NHẠC NỀN------------------------------------------>
+  <div class="mobile-container">
+<!---------------------save&date-------------------->
+	  <div class="hero-section">
+            <img class="wedding-img" src="img/WEDDINGFIRST.png" alt="Ảnh cưới đầu trang">
+            
+            <div class="save-the-date">
+                <h2>Save</h2>
+                <span class="the">the</span>
+                <h2>Date</h2>
+            </div>
+        </div>
+<script>
+window.addEventListener("load", () => {
+    document.querySelector(".save-the-date")
+            .classList.add("active");
+});
+</script>
+<!-----------------------cô dâu/chú rể-------------------->
+	  <div class="invitation-content">
+            <h1 class="couple-name groom">Thành Đô</h1>
+			<img class="centerring" src="img/THERING.png" alt="Ảnh cưới NHẪN NỐI">
+			<h1 class="couple-name bride">Phương Thảo</h1>
+            
+            <p class="greeting-text">
+                Gửi đến gia đình và<br>bạn bè thân yêu!
+            </p>
+        </div>
+	 <script>
+	  document.addEventListener("DOMContentLoaded", function () {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.2
+    });
+
+    document.querySelectorAll('.couple-name').forEach(el => {
+        observer.observe(el);
+    });
+});
+		 </script>
+<!----------------------thông báo -------------------->
+	  <div class="announcement-section">
+            <div class="announcement-flex">
+                <div class="announcement-text">
+                    <p>Chúng con xin được vui mừng thông báo:
+						<br> Một trong những ngày hạnh phúc nhất
+						<br> cuộc đời chúng con - ngày cưới sắp diễn ra
+					</p>
+                    <p>Xin được trân trọng mời mọi người
+						<br> cùng chung vui trong ngày đặc biệt này!
+					</p>
+                </div>
+            </div>
+		  <img class="cainoimg" src="img/CAINONEN.png" alt="cái nơ cuối box">
+        </div>
+<!---------------------imagewedding-------------------->
+	  <div class="familysection">
+		  <img src="IMG/BACKGROUNDWHITE1.png" alt="Khung nền gia đình" class="familybghtml">
+		  <div class="familycontentoverlay">
+			  <div class="familytitle">
+				  <h2>Gia đình</h2>
+				  <h2 class="titleright">Chúng tôi</h2>
+			  </div>
+			  <div class="familyinfocontainer">
+				  <div class="family-block groomside">
+					  <h3>NHÀ TRAI</h3>
+					  <p class="parent-name">Ông: Nguyễn Văn Ba</p>
+					  <p class="invite-label">Trân trọng đón con dâu về:</p>
+					  <p class="couple-highlight">💍 Nguyễn Thành Đô</p>
+				  </div>
+				  <div class="family-block brideside">
+					  <h3>NHÀ GÁI</h3>
+					  <p class="parent-name">Ông: Nguyễn Văn Hải</p>
+					  <p class="parent-name">Bà: Phan Thị Thành</p>
+					  <p class="invite-label">Trân trọng gả con gái:</p>
+					  <p class="couple-highlight">💍 Nguyễn Thị Phương Thảo</p>
+				  </div>
+			  </div>
+		  </div>
+	  </div>
+<!---------------------wedding number1------------------->
+	  <div class="event-section1">
+            <div class="event-hero1">
+                <img src="IMG/gạch 3.png" alt="Ảnh lễ ăn hỏi răng cưa đỏ" class="eventimgps1">
+            </div>
+
+            <div class="event-details1">
+                <h2 class="eventmaintitle1">Lễ ăn hỏi - Xin dâu</h2>
+                <p class="event-subtitle1">( Nhà gái )</p>
+
+                <div class="calendargrid">
+                    <div class="cal-col left-col">
+                        <span class="time-block">11 giờ</span>
+                        <span class="time-number">00</span>
+                    </div>
+                    <div class="cal-col center-col">
+                        <span class="day-text">Thứ 6</span>
+                        <span class="date-number">17</span>
+                        <span class=" 	">Tháng 7</span>
+                    </div>
+                    <div class="cal-col right-col">
+                        <span class="year-text">Năm</span>
+                        <span class="year-number">2026</span>
+                    </div>
+                </div>
+
+                <p class="lunar-date">(Nhằm ngày 04 tháng 06 năm Bính Ngọ)</p>
+
+                <div class="location-info">
+                    <p class="location-title">TẠI: gia đình ông bà Hải Thành</p>
+                    <p class="location-address">Xóm Hòa Sơn - Hương Xuân - Hương Khê - Hà Tĩnh</p>
+                </div>
+
+                <div class="party-block">
+                    <h3 class="party-title">TIỆC MỪNG VU QUY</h3>
+                    <p class="party-time">18 Giờ 00 - Thứ Năm</p>
+                    <h2 class="party-date">16.07.2026</h2>
+                    <p class="lunar-date-sub">(Nhằm ngày 03 tháng 06 năm Bính Ngọ)</p>
+                </div>
+                <div class="map-button-wrapper">
+                    <a href="" class="map-button" target="_blank">Xem bản đồ</a>
+                </div>
+            </div>
+        </div>
+<!---------------------wedding number2-------------------->
+	  <div class="event-section2">
+		  <img src="IMG/BACKGROUNDWHITE3.png" alt="Khung nền gia đình" class="weddingbgenvent2">
+		  <div class="weddingboxevent2">
+			  <h2 class="event-title2">Lễ Hôn Phối</h2>
+			  <p class="event-subtitle2">( Nhà thờ Kiên Ngãi )</p>
+			  <div class="calendar-badge">
+				  <div class="cal-day">22</div>
+				  <div class="cal-month">July</div>
+				  <div class="cal-year">2026</div>
+			  </div>
+			  <p class="lunar-date2">(Nhằm ngày 09 tháng 06 năm Bính Ngọ)</p>
+			  <div class="location-box">
+				  <p class="loc-prefix">TẠI: Tại nhà thờ Kiên Ngãi</p>
+				  <p class="loc-detail">Thôn Kiên Ngãi - Xã Bình Khê - Tỉnh Gia Lai</p>
+			  </div>
+			  <div class="party-block2">
+                    <h3 class="party-title2">TIỆC MỪNG VU QUY</h3>
+                    <p class="party-time2">19 giờ - Tối thứ 4</p>
+                    <h2 class="party-date2">22.07.2026</h2>
+                    <p class="lunar-date-sub2">(Nhằm ngày 04 tháng 06 năm Bính Ngọ)</p>
+                </div>
+                <div class="map-button-wrapper2">
+                    <a href="" class="map-button2" target="_blank">Xem bản đồ</a>
+                </div>
+		  </div>
+	  </div>
+<!---------------------image much--------------------->
+<section class="gallery">
+
+    <div class="photo left reveal">
+        <img src="img/NHAT3268 (1).jpg">
+    </div>
+
+    <div class="photo right reveal">
+        <img src="img/NHAT3306.jpg">
+    </div>
+
+    <div class="photo left reveal">
+        <img src="img/NHAT3206.jpg">
+    </div>
+
+    <div class="photo right reveal">
+        <img src="img/NHAT3098 (6).jpg">
+    </div>
+
+</section>
+<!---------------------wedding number3---------------->
+	  <div class="event-section3">
+    <img src="img/BACKGROUNDVOM.png" class="weddingbgenvent3" alt="Khung nền nhà trai">
+    
+    <div class="weddingboxevent3">
+        <h2 class="event-title-3">Lễ Rước Dâu</h2>
+        <p class="event-subtitle-3">( Nhà Trai )</p>
+<div class="date-section">
+  <div class="date-column">
+    <div class="line"></div>
+    <span class="day">23</span>
+    <div class="line"></div>
+  </div>
+
+  <div class="month-column">
+    <span class="month">July</span>
+  </div>
+
+  <div class="date-column">
+    <div class="line"></div>
+    <span class="year">2026</span>
+    <div class="line"></div>
+  </div>
+</div>
+		<p class="lunar-date-3">(Nhằm ngày 10 tháng 06 năm Bính Ngọ)</p>
+		<div class="location-box-3">
+			<p class="loc-prefix-3">TẠI: Tại gia đình ông Ba</p>
+            <p class="loc-detail-3">TT Phú Phong - Tây Sơn - Bình Định</p>
+			<p class="loc-time-3">10 Giờ 00 - Thứ Sáu</p>
+		</div>
+		<div class="map-button-wrapper3">
+                    <a href="" class="map-button3" target="_blank">Xem bản đồ</a>
+                </div>
+		  </div>
+	  </div>
+<!-----------------ảnh xoay ----------------------->
+<div class="avatar-section">
+    <div class="wedding-avatar-box">
+      <img src="img/THANKYOUMOINGUOI.png" alt="Wedding Photo" class="wedding-img">
+    </div>
+  </div>
+<!----------------------VIDEO ---------------->
+<section class="music-player">
+	<video id="bgVideo" autoplay muted loop playsinline><source src="img/From Klickpin.com- Beautiful small bedroom decor ideas that feel fresh elevated and surprisingly easy to recreate at home for beginners who want i_1.mp4" type="video/mp4">
+    </video>
+
+</section>
+	  <!----------------------VIDEO ---------------->
+<!----------------------SCRIP CỦA VIDEO--------------------->
+<!-----------------lịch------------------------->
+	  <div class="countdown-section">
+
+		  <h3 class="countdown-name">"Chúng mình sẽ cùng về chung một mái nhà và một cuộc sống mới cùng nhau tại..."</h3>
+
+    <div class="countdown-boxes">
+
+        <div class="count-item">
+            <span id="days">00</span>
+            <p>Ngày</p>
+        </div>
+
+        <div class="count-item">
+            <span id="hours">00</span>
+            <p>Giờ</p>
+        </div>
+
+        <div class="count-item">
+            <span id="minutes">00</span>
+            <p>Phút</p>
+        </div>
+
+        <div class="count-item">
+            <span id="seconds">00</span>
+            <p>Giây</p>
+        </div>
+
+    </div>
+
+</div>
+<!-----------------------------script của lịch ----------------------------->
+	  <script>
+
+const weddingDate = new Date("2026-07-23T10:00:00").getTime();
+
+function updateCountdown(){
+
+    const now = new Date().getTime();
+
+    const distance = weddingDate - now;
+
+    const days = Math.floor(distance / (1000*60*60*24));
+
+    const hours = Math.floor(
+        (distance % (1000*60*60*24))
+        /(1000*60*60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000*60*60))
+        /(1000*60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000*60))
+        /1000
+    );
+
+    document.getElementById("days").innerHTML = days;
+    document.getElementById("hours").innerHTML = hours;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+}
+
+updateCountdown();
+
+setInterval(updateCountdown,1000);
+
+</script>
+<!-----------------------------script của lịch ----------------------------->
+<!----------------------ẢNH, ---------------->
+<div class="PHOTOLATE">
+        <img src="img/NHAT2937.jpg" alt="Wedding Photo" class="QUADEP">
+    </div>
+<!------------------------footer---------------------->
+<section class="wishes-section">
+    <div class="wish-form">
+<input
+    type="text"
+    id="senderName"
+    class="wish-input"
+    placeholder="Nhập tên của bạn">
+
+<textarea
+    id="senderWish"
+    class="wish-message"
+    placeholder="Gửi lời chúc của bạn"></textarea>
+</div>
+<button
+    type="button"
+    id="sendWishBtn"
+    class="wish-btn">
+    Gửi lời chúc
+</button>
+</section>
+	  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init({
+    publicKey: "dSBqlT0Yj5SXwuwqO"
+});
+
+const nameInput = document.getElementById("senderName");
+const wishInput = document.getElementById("senderWish");
+const sendBtn = document.getElementById("sendWishBtn");
+
+/* kiểm tra có nhập hay chưa */
+function checkInputs(){
+
+    if(
+        nameInput.value.trim() !== "" &&
+        wishInput.value.trim() !== ""
+    ){
+        sendBtn.classList.add("active");
+    }
+    else{
+        sendBtn.classList.remove("active");
+    }
+
+}
+
+nameInput.addEventListener("input", checkInputs);
+wishInput.addEventListener("input", checkInputs);
+
+sendBtn.addEventListener("click", function(){
+
+    const name = nameInput.value.trim();
+    const message = wishInput.value.trim();
+
+    if(!name || !message){
+        alert("Vui lòng nhập tên và lời chúc!");
+        return;
+    }
+
+    sendBtn.innerHTML = "Đang gửi...";
+    sendBtn.disabled = true;
+
+    emailjs.send(
+        "service_dz3nc8c",
+        "template_oydt2rf",
+        {
+            name: name,
+            message: message
+        }
+    )
+    .then(function(){
+
+        alert("💌 Cảm ơn lời chúc của bạn!");
+
+        /* reset form */
+        nameInput.value = "";
+        wishInput.value = "";
+
+        /* đưa nút về trạng thái ban đầu */
+        sendBtn.classList.remove("active");
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = "Gửi lời chúc";
+
+    })
+    .catch(function(error){
+
+        console.log(error);
+
+        alert("Gửi thất bại, vui lòng thử lại.");
+
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = "Gửi lời chúc";
+
+    });
+
+});
+
+</script>
+<div class="gift-container">
+
+    <button class="gift-btn" onclick="openQR('qrchure')">
+        <span class="gift-icon">🎁</span>
+        <span>quà mừng cưới chú rể</span>
+    </button>
+
+    <button class="gift-btn" onclick="openQR('qrcodau')">
+        <span class="gift-icon">🎁</span>
+        <span>quà mừng cưới cô dâu</span>
+    </button>
+
+</div>
+
+<div id="qrModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeQR()">&times;</span>
+
+        <img id="qrImage" src="" alt="QR Code">
+
+    </div>
+
+</div>
+	  <script>
+
+function openModal(type){
+
+    const modal = document.getElementById("qrModal");
+    const img = document.getElementById("qrImage");
+
+    if(type === "qr-chure"){
+        img.src = "img/qr-chure.png";
+    }
+    else{
+        img.src = "img/QR CODAU";
+    }
+
+    modal.classList.add("active");
+}
+
+function closeModal(event){
+
+    if(event.target.id === "qrModal"){
+        document
+            .getElementById("qrModal")
+            .classList.remove("active");
+    }
+
+}
+
+</script>
+    <div class="photoTHANKYOU">
+        <img src="img/THANKYOUMOINGUOI.png" alt="Wedding Photo" class="THANKYOU">
+    </div>
+	 </div>
+
+	 <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const reveals = document.querySelectorAll(".reveal");
+
+    console.log("Found:", reveals.length);
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                }
+            });
+        },
+        {
+            threshold: 0.2
+        }
+    );
+
+    reveals.forEach((item) => {
+        observer.observe(item);
+    });
+
+});
+</script>
+ </body>
+</html>
